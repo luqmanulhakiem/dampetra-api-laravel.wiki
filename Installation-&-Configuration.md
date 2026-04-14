@@ -24,3 +24,9 @@ php artisan serve
 ```
 2. you can access documentation on this link : 
 http://127.0.0.1:8000/api/documentation
+
+# JWT
+### Generate JWT Secret
+```
+php artisan jwt:secret
+```
