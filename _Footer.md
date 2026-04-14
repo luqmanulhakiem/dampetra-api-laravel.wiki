@@ -1,0 +1,1 @@
+Copyright 2026 Dampetra Wiki by Luqmanul Hakiem
